@@ -1,0 +1,30 @@
+{
+  "@@locale": "en",
+  "appTitle": "My App",
+  "homeWelcome": "Welcome!",
+  "homeSubtitle": "Create your account to get started.",
+  "homeButton": "Sign up",
+  "signupTitle": "Sign Up",
+  "fieldNom": "Last name",
+  "fieldPrenom": "First name",
+  "fieldEmail": "Email address",
+  "fieldPassword": "Password",
+  "fieldConfirmPassword": "Confirm password",
+  "fieldCgu": "I accept the terms of use",
+  "buttonSubmit": "Create my account",
+  "errorRequired": "This field is required",
+  "errorEmail": "Invalid email address",
+  "errorPasswordLength": "Password must be at least 6 characters",
+  "errorPasswordMatch": "Passwords do not match",
+  "errorCgu": "You must accept the terms",
+  "successMessage": "Registration successful! Welcome {nom}.",
+  "@successMessage": {
+    "placeholders": {
+      "nom": {
+        "type": "String"
+      }
+    }
+  },
+  "dialogOk": "OK",
+  "backButton": "Back"
+}

@@ -1,0 +1,30 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Mon App",
+  "homeWelcome": "Bienvenue !",
+  "homeSubtitle": "Créez votre compte pour commencer.",
+  "homeButton": "S'inscrire",
+  "signupTitle": "Inscription",
+  "fieldNom": "Nom",
+  "fieldPrenom": "Prénom",
+  "fieldEmail": "Adresse e-mail",
+  "fieldPassword": "Mot de passe",
+  "fieldConfirmPassword": "Confirmer le mot de passe",
+  "fieldCgu": "J'accepte les conditions d'utilisation",
+  "buttonSubmit": "Créer mon compte",
+  "errorRequired": "Ce champ est obligatoire",
+  "errorEmail": "Adresse e-mail invalide",
+  "errorPasswordLength": "Le mot de passe doit contenir au moins 6 caractères",
+  "errorPasswordMatch": "Les mots de passe ne correspondent pas",
+  "errorCgu": "Vous devez accepter les CGU",
+  "successMessage": "Inscription réussie ! Bienvenue {nom}.",
+  "@successMessage": {
+    "placeholders": {
+      "nom": {
+        "type": "String"
+      }
+    }
+  },
+  "dialogOk": "OK",
+  "backButton": "Retour"
+}
